@@ -1,1 +1,1 @@
-- How to use DI container (chrome-extension://klbibkeccnjlkjkiokjodocebajanakg/suspended.html#ttl=TSyringe%20-%20JavaScript%2FTypeScript%E5%90%91%E3%81%91%E3%81%AE%E8%BB%BD%E9%87%8FDI%E3%82%B3%E3%83%B3%E3%83%86%E3%83%8A%20-%20Folioscope&pos=0&uri=https://i-beam.org/2019/06/05/tsyringe/)
+- How to use DI container (https://i-beam.org/2019/06/05/tsyringe/)
