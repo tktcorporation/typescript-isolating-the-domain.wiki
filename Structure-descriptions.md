@@ -36,10 +36,14 @@
 
 - Repository の実装クラス
 
-## Data Access Object
+## Mapper
 
 - DB への操作の最小単位
-- やたらめったら呼び出すと、DB 側の整合性が壊れる
+- 呼び出しによって、DB 側の整合性が壊れる可能性がある
+
+## Data Access Object
+
+- Mapper の実装クラス
 
 # Domain
 
