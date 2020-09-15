@@ -1,4 +1,4 @@
-# Roles descriptions
+# Responsibilities description
 
 # Application
 
