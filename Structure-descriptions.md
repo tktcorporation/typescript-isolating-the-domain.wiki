@@ -1,5 +1,10 @@
 # Responsibilities description
 
+# Domain
+
+- 業務の関心ごと、業務ロジックを実装する
+- 関心ごとが異なれば、重複したフィールドを持っても構わない
+
 # Application
 
 - 業務の実行を担当する
@@ -29,8 +34,7 @@
 
 # Infrastructure
 
-- 業務の関心ごとから切り離されたクラス群
-- 外部との接続を担当する
+- Domain と外部との接続を担当する
 
 ## DataSource
 
@@ -44,8 +48,3 @@
 ## Data Access Object
 
 - Mapper の実装クラス
-
-# Domain
-
-- 業務の関心ごと、業務ロジックを実装する
-- 関心ごとが異なれば、重複したフィールドを持っても構わない
